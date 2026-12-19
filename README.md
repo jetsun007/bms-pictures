@@ -1,0 +1,9 @@
+# bms-pictures
+
+Screenshots of a small Franche-Comté / Switzerland theater in the making for Falcon BMS 4.38, for forum posts. Work in progress. No game files here.
+
+Data seen in the pictures:
+
+- IGN BD ORTHO and BD TOPO, Etalab 2.0 licence.
+- Sentinel-2 cloudless – https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0.
+- © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, CC BY 4.0.
