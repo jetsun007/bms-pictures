@@ -10,3 +10,5 @@ Data seen in the pictures:
 - Chillon castle: building data © swisstopo (swissBUILDINGS3D 2.0, swissALTI3D).
 - Mountains: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
 - The giant cow: "Plastic cow - statue" by 3dhdscan (https://sketchfab.com/3d-models/plastic-cow-statue-3f89ba2899194ed2beb521e637e9a0a1), CC BY 4.0, cut from its base and repainted.
+
+`nevadum-nyon-before-after.jpg` and `nevadum-nyon-wide.jpg`: Falcon BMS, ground photos © swisstopo / BD ORTHO, IGN / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
