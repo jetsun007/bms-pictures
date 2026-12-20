@@ -14,3 +14,5 @@ Data seen in the pictures:
 `nevadum-nyon-before-after.jpg` and `nevadum-nyon-wide.jpg`: Falcon BMS, ground photos © swisstopo / BD ORTHO, IGN / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
 
 `nevadum-eiger-before-after.jpg`: Falcon BMS, ground photo on the left Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016), on the right © swisstopo; relief © swisstopo (swissALTI3D) and Copernicus.
+
+`nevadum-night-before-after.jpg`: a map of the night tiles, not a screenshot. Night lights on the right drawn by us from built-up areas, © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, CC BY 4.0. On the left, the original Korean tiles of Falcon BMS.
