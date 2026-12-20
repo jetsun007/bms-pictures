@@ -12,3 +12,5 @@ Data seen in the pictures:
 - The giant cow: "Plastic cow - statue" by 3dhdscan (https://sketchfab.com/3d-models/plastic-cow-statue-3f89ba2899194ed2beb521e637e9a0a1), CC BY 4.0, cut from its base and repainted.
 
 `nevadum-nyon-before-after.jpg` and `nevadum-nyon-wide.jpg`: Falcon BMS, ground photos © swisstopo / BD ORTHO, IGN / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
+
+`nevadum-eiger-before-after.jpg`: Falcon BMS, ground photo on the left Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016), on the right © swisstopo; relief © swisstopo (swissALTI3D) and Copernicus.
