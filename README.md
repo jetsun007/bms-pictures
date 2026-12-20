@@ -18,3 +18,5 @@ Data seen in the pictures:
 `nevadum-night-before-after.jpg`: a map of the night tiles, not a screenshot. Night lights on the right drawn by us from built-up areas, © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, CC BY 4.0. On the left, the original Korean tiles of Falcon BMS.
 
 `nevadum-mer-de-glace.jpg`: Falcon BMS, the Mer de Glace near Mont Blanc. Ground photo BD ORTHO, IGN (Etalab 2.0), and Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016); relief LiDAR HD, IGN (Etalab 2.0), © swisstopo (swissALTI3D) and Copernicus.
+
+`nevadum-la-chaux-de-fonds.jpg`: Falcon BMS, La Chaux-de-Fonds. Buildings from swissBUILDINGS3D, © swisstopo; ground photos © swisstopo / BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
