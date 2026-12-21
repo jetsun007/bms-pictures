@@ -26,3 +26,5 @@ Data seen in the pictures:
 `nevadum-belieu-fermes.jpg`: Falcon BMS, farms around Le Bélieu. Building positions BD TOPO, IGN (Etalab 2.0) and © OpenStreetMap contributors (ODbL); farm models by us, inspired by photos by Arnaud 25, CC BY-SA 3.0, Wikimedia Commons; ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
 
 `nevadum-dole-ponts.jpg`: Falcon BMS, the Doubs and its bridges at Dole. Bridges, river and buildings from BD TOPO, IGN (Etalab 2.0); ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
+
+`nevadum-besancon.jpg`: Falcon BMS, the roofs of Besançon and the Doubs. Buildings from BD TOPO, roofs and centre from the aerial photo BD ORTHO, IGN (Etalab 2.0); farther ground Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
