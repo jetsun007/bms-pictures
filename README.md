@@ -30,3 +30,7 @@ Data seen in the pictures:
 `nevadum-besancon.jpg`: Falcon BMS, the roofs of Besançon and the Doubs. Buildings from BD TOPO, roofs and centre from the aerial photo BD ORTHO, IGN (Etalab 2.0); farther ground Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
 
 `nevadum-luxeuil-f16.jpg`: Falcon BMS, an F-16 over the runway at Luxeuil, with the taxiways and parking we laid. The aircraft is the stock one of Falcon BMS.
+
+`nevadum-besancon-citadelle-doubs.jpg`: Falcon BMS, the citadel of Besançon and the Doubs, now water through the town centre. Buildings and river from BD TOPO, IGN (Etalab 2.0); ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
+
+`nevadum-besancon-pont-battant.jpg`: Falcon BMS, the Pont Battant over the Doubs in Besançon. Bridges, river and buildings from BD TOPO, IGN (Etalab 2.0); ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
