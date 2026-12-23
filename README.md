@@ -42,3 +42,7 @@ Data seen in the pictures:
 `nevadum-luxeuil-les-bains-east.jpg` and `nevadum-luxeuil-les-bains-centre.jpg`: Falcon BMS, Luxeuil-les-Bains from about 150 m; every house at its real place. Buildings from BD TOPO, IGN (Etalab 2.0); ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
 
 `nevadum-luxeuil-mirage-stele.jpg`: Falcon BMS, the Mirage on its stele by the west taxiway of Luxeuil. Work-in-progress version of Nevadum.
+
+`nevadum-arbois-centre.jpg`, `nevadum-arbois-east.jpg`, `nevadum-arbois-vineyards.jpg`: Falcon BMS, Arbois (Jura) from about 150 m and from 3 km out, with its vineyards. Buildings from BD TOPO, IGN (Etalab 2.0); ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
+
+`nevadum-salins-valley.jpg`, `nevadum-salins-forts.jpg`, `nevadum-salins-far.jpg`: Falcon BMS, Salins-les-Bains in its valley, the ridges above it, and the whole valley from 3 km out. Same sources and licences.
