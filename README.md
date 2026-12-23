@@ -34,3 +34,11 @@ Data seen in the pictures:
 `nevadum-besancon-citadelle-doubs.jpg`: Falcon BMS, the citadel of Besançon and the Doubs, now water through the town centre. Buildings and river from BD TOPO, IGN (Etalab 2.0); ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
 
 `nevadum-besancon-pont-battant.jpg`: Falcon BMS, the Pont Battant over the Doubs in Besançon. Bridges, river and buildings from BD TOPO, IGN (Etalab 2.0); ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
+
+`nevadum-luxeuil-base-low.jpg`: Falcon BMS, Luxeuil air base from about 150 m: the runway, parked F-16s, the shelters, the tower and the Vosges behind. Work-in-progress version of Nevadum. Ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
+
+`nevadum-luxeuil-montbeliarde.jpg`: Falcon BMS, the Montbéliarde cow of Luxeuil air base on her Comté-wheel pedestal. Work-in-progress version of Nevadum.
+
+`nevadum-luxeuil-les-bains-east.jpg` and `nevadum-luxeuil-les-bains-centre.jpg`: Falcon BMS, Luxeuil-les-Bains from about 150 m; every house at its real place. Buildings from BD TOPO, IGN (Etalab 2.0); ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
+
+`nevadum-luxeuil-mirage-stele.jpg`: Falcon BMS, the Mirage on its stele by the west taxiway of Luxeuil. Work-in-progress version of Nevadum.
