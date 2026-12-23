@@ -46,3 +46,5 @@ Data seen in the pictures:
 `nevadum-arbois-centre.jpg`, `nevadum-arbois-east.jpg`, `nevadum-arbois-vineyards.jpg`: Falcon BMS, Arbois (Jura) from about 150 m and from 3 km out, with its vineyards. Buildings from BD TOPO, IGN (Etalab 2.0); ground photo BD ORTHO, IGN (Etalab 2.0) / Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016).
 
 `nevadum-salins-valley.jpg`, `nevadum-salins-forts.jpg`, `nevadum-salins-far.jpg`: Falcon BMS, Salins-les-Bains in its valley, the ridges above it, and the whole valley from 3 km out. Same sources and licences.
+
+`nevadum-ground-jura-before-after.jpg`: the Jura from above, before (Sentinel-2 satellite, as in Nevadum 0.1.4) and after (aerial photo, Nevadum 0.1.5). `nevadum-ground-lure-before-after.jpg`: around Lure and Belfort from above, satellite on the left, aerial photo on the right, not yet in the game. Aerial photo: BD ORTHO, IGN (Licence Ouverte Etalab 2.0). Satellite: Sentinel-2 cloudless 2016 by EOX (CC BY 4.0, contains modified Copernicus Sentinel data 2016).
